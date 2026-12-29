@@ -30,7 +30,7 @@ export function Overview() {
         </div>
       </section>
       <section className="activity-section" aria-labelledby="activity-title">
-        <div className="section-heading"><div><h2 id="activity-title">Recent activity</h2><p>Changes that may need an operator response.</p></div></div>
+        <div className="section-heading"><div><h2 id="activity-title">Recent activity</h2><p>Recent changes that may need a response.</p></div></div>
         <ol className="activity-list">
           <li><span>22:41</span><div><strong>policy-worker requires review</strong><p>One readiness check did not complete in prod-east-2.</p></div></li>
           <li><span>22:36</span><div><strong>inventory-api deployed</strong><p>Version 2026.08.26-4 reached all production replicas.</p></div></li>
