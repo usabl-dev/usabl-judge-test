@@ -76,7 +76,7 @@ export function Deployments() {
         </form>
         <div className="deployment-actions pf-v6-c-toolbar" role="toolbar" aria-label={isRepaired ? 'Deployment actions' : undefined}>
           <button type="button" className="primary-action" onClick={() => setDeploymentStarted(true)}>Start deployment</button>
-          <button type="button" className="icon-action" data-testid="clear-filters" aria-label={isRepaired ? 'Clear filters' : undefined} onClick={clearFilters}><span aria-hidden="true">×</span></button>
+          <button type="button" className="icon-action" data-testid="clear-filters" title={isRepaired ? '' : undefined} onClick={clearFilters}><span aria-hidden="true">×</span></button>
         </div>
         {isRepaired ? <div className="notification-region" role="status" aria-live="polite">{notification}</div> : notification}
         <p className="result-count" aria-live="polite">{filteredDeployments.length} deployments shown</p>
